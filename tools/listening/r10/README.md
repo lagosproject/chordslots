@@ -1,6 +1,6 @@
 # R10: pairwise tritone listening test
 
-Material for the R10 row in `docs/GENERAL-PLAN.md`. It is run in the same session as task 5 (producer listening). Perception only: no production experience is needed, and non-producers are fine.
+Material for the [tritone listening test](https://github.com/lagosproject/chordslots/issues/17). Run it in the same session as the [Brightness listening study](https://github.com/lagosproject/chordslots/issues/7). Perception only: no production experience is needed, and non-producers are fine.
 
 ## Contents
 

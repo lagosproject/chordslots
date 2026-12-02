@@ -31,7 +31,7 @@ The per-progression values are in `raw/summary.md`. Their largest swing is P4 wi
 | Caug | 0.467 | 0.480 | 0.453 |
 | Cdim7 | 0.612 | 0.723 | 0.502 |
 
-These are symbolic values (`tensionOf`, no voicing). The values for variant a match the R2 table in `docs/GENERAL-PLAN.md` (G7 0.743, Gmaj7 0.760).
+These are symbolic values (`tensionOf`, no voicing). The values for variant a match the R2 table in the [November 2026 engine review](https://github.com/lagosproject/chordslots/blob/d246643b21a73369d1d0fc823c2389f9cd06955d/docs/GENERAL-PLAN.md#r2-progress-tritone-term) (G7 0.743, Gmaj7 0.760).
 
 ## 3. Chord types whose Tension changes by more than 0.05
 

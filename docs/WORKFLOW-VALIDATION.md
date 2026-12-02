@@ -1,4 +1,4 @@
-# Roadmap pilot
+# Workflow validation
 
 ## Demo files
 
@@ -12,7 +12,7 @@ Run the built `chordslots_plugin_tests` executable with `--roadmap-demo <output-
 
 ## Host checks
 
-Use Windows VST3 in Ableton Live first. Use Logic's AU MIDI FX path separately with the plug-in ahead of a destination instrument. Record the exact build and host version. Time installation and routing separately from musical edits.
+Record results in the [host validation issue](https://github.com/lagosproject/chordslots/issues/22). Use Windows VST3 in Ableton Live first. Use Logic's AU MIDI FX path separately with the plug-in ahead of a destination instrument. Record the exact build and host version. Time installation and routing separately from musical edits.
 
 1. Open Progression Library, preview Down the Stairwell, load it, lock slot 1 and the cuts, and draw a rise in Tension across bars 3–4. Roll and check the first chord and voicing. Compare the three new Feel patterns with the same sound and progression.
 2. In A–D, keep the first take, audition two credible alternatives, and return to the keeper. Log actions, bank slots used solely for audition, and any mismatch in recovered chord, voicing, or feel.
@@ -26,6 +26,6 @@ The chord importer accepts one pitched track and channel, simultaneous note star
 
 Use the [existing listening survey workflow](../tools/listening/test-page/README.md) for evidence about perceived tension, brightness, and mood. The two demo comparisons are diagnostic fixtures. Keep their observations separate from survey results and consult the survey before requesting any additional listening rounds.
 
-For the workflow pilot, compare the same chord-first tasks in Scaler 3 and Chordjam, the melody task in ANTHEM and Hookpad 3, and rapid audition in SPAWN. Include the producer's usual DAW workflow as a baseline. Alternate product order and record raw counts alongside medians.
+Record results in the [producer workflow issue](https://github.com/lagosproject/chordslots/issues/23). Compare the same chord-first tasks in Scaler 3 and Chordjam, the melody task in ANTHEM and Hookpad 3, and rapid audition in SPAWN. Include the producer's usual DAW workflow as a baseline. Alternate product order and record raw counts alongside medians.
 
 Record time to a take worth keeping, clicks, wrong recoveries, routing or timing fixes, and whether the user could tell when to enable Follow Melody Rhythm. Zero unplanned note offsets, failed lock recoveries, or section alignment errors are required on these fixtures. Use repeated recovery friction to decide whether to prototype temporary A/B. Use repeated chord-choice difficulty or section-transition edits to decide which Phase 5 feature to build.

@@ -1969,7 +1969,7 @@ static void testTensionHierarchy()
     }
 }
 
-// H8 guard (docs/GENERAL-PLAN.md). The interval predicates read raw intervals, so an extension
+// Guard for chord extensions above the octave. The interval predicates read raw intervals, so an extension
 // above 12 is not reduced (hasMajorThird looks for 4, not 16). Every predicate is computed on the
 // intervals as written and on the same intervals reduced modulo 12. A type whose result differs is
 // sensitive to that convention. Only the types in the allowlist are expected to be sensitive today;

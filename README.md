@@ -107,7 +107,7 @@ For the Logic smoke check, rescan Audio Units, create a software-instrument trac
 
 CTest runs `core`, `performance`, `trigger`, `plugin`, and `eval`. macOS builds also run `midi_fx`, which checks the AU MIDI processor's identity, bus layout, and MIDI output. The plugin suite runs the real processor with simulated host transport and checks MIDI/audio behavior, save/restore, and export. `eval` compares musical metrics with a committed Linux baseline. CI skips that comparison on macOS and Windows.
 
-See the [roadmap pilot](docs/ROADMAP-PILOT.md) for the two-path demo, host checks, and listening tasks for the factory content.
+Follow implementation work and product decisions in the [ChordSlots Roadmap](https://github.com/users/lagosproject/projects/3). See the [workflow validation guide](docs/WORKFLOW-VALIDATION.md) for demo fixtures and host checks.
 
 Render a screenshot without opening a DAW.
 

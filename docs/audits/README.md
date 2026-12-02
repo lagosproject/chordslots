@@ -48,4 +48,4 @@ cmake --build build --config Release --target chordslots_plugin_tests
 & ./docs/audits/mood-check/run.ps1
 ```
 
-Pass `-BuildDir` to the scripts to reuse another build folder. The menu capture uses the JUCE editor without a window. To check a plugin loaded in a DAW, follow the integration task in the [general plan](../GENERAL-PLAN.md).
+Pass `-BuildDir` to the scripts to reuse another build folder. The menu capture uses the JUCE editor without a window. To check a plugin loaded in a DAW, follow the [workflow validation guide](../WORKFLOW-VALIDATION.md#host-checks).

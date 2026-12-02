@@ -1,6 +1,6 @@
 # ChordSlots research base
 
-Review of November 2026. References used to study Harmony's curves, design the audits and compare the composition workflow. The [general plan](GENERAL-PLAN.md) collects the decisions and the next work.
+Review of November 2026. References used to study Harmony's curves, design the audits and compare the composition workflow. The [November 2026 review](https://github.com/lagosproject/chordslots/blob/d246643b21a73369d1d0fc823c2389f9cd06955d/docs/GENERAL-PLAN.md) records the original findings and decisions. Follow current work in the [ChordSlots Roadmap](https://github.com/users/lagosproject/projects/3).
 
 ## Tension, expectation and closure
 
@@ -21,7 +21,7 @@ Review of November 2026. References used to study Harmony's curves, design the a
 | Source | How it was used in ChordSlots |
 |---|---|
 | Temperley and Tan (2013), *Emotional Connotations of Diatonic Modes*. [Article](https://davidtemperley.com/wp-content/uploads/2015/11/temperley-tan.pdf) · Tan and Temperley (2017), follow-up study on familiarity and mode. [Article](https://davidtemperley.com/wp-content/uploads/2017/01/tan-temperley17.pdf) | They justify studying modal color and the line of fifths. The judgments were about perceived happiness in melodies. That Ionian was rated above Lydian limits a strictly increasing reading of that axis. |
-| Smit, Dobrowohl, Schaal, Milne and Herff (2020), *Perceived Emotions of Harmonic Cadences*. [Article](https://doi.org/10.1177/2059204320938635) | Mode and mean pitch height influenced the valence of cadences. It motivated controlling chord and register separately in the [Brightness listening test](CONTINUITY-PLAN.md). |
+| Smit, Dobrowohl, Schaal, Milne and Herff (2020), *Perceived Emotions of Harmonic Cadences*. [Article](https://doi.org/10.1177/2059204320938635) | Mode and mean pitch height influenced the valence of cadences. It motivated controlling chord and register separately in the [Brightness listening test](BRIGHTNESS-LISTENING.md). |
 | Eerola, Friberg and Bresin (2013), *Emotional expression in music: contribution, linearity, and additivity of primary musical cues*. [Article](https://doi.org/10.3389/fpsyg.2013.00487) · *SyMuPe: Affective and Controllable Symbolic Music Performance* (2025). [Preprint](https://arxiv.org/abs/2511.03425) | References for understanding expression as the result of several cues and for studying expressive changes over a MIDI performance. The Energy audit measures velocity, density and MIDI output. |
 | Eerola and Vuoskoski (2011), *A comparison of the discrete and dimensional models of emotion in music*. [Soundtracks data](https://github.com/tuomaseerola/soundtracks/) · *GlobalMood* (2025). [Project data](https://cms.mus.cam.ac.uk/datasets/globalmood/) | References for the vocabulary and the limits of mood labels. Soundtracks gathers dimensional and discrete ratings. GlobalMood provides descriptors in different languages, including Spanish. |
 | *EmoGen* (2023). [Article](https://arxiv.org/abs/2307.01229) · *EMOPIA* (2021). [Article and described data](https://arxiv.org/abs/2108.01374) · *DEAM*. [Dataset](https://cvml.unige.ch/databases/DEAM/) | EmoGen serves as a precedent for translating labels into musical attributes. EMOPIA offers piano MIDI with per-clip labels. DEAM offers valence and arousal curves on audio. They were considered as references for interpretation and vocabulary, with harmony mixed with other signals in their stimuli. |
@@ -51,7 +51,7 @@ Three automatic reviews with primary sources and a manual check of the main lice
 
 ## Cross-check added by the critical review
 
-Sources incorporated on 18 November 2026 to cross-check findings H1–H8 and tasks R1–R9 of the [general plan](GENERAL-PLAN.md#critical-review-of-the-music-engine). The bibliographic data (authors, year, journal and DOI) were checked with searches. The content is summarized from abstracts and records, not from the full text. It is advisable to read the whole article before basing a design decision on it.
+Sources incorporated on 18 November 2026 to cross-check findings H1–H8 and tasks R1–R9 of the [November 2026 engine review](https://github.com/lagosproject/chordslots/blob/d246643b21a73369d1d0fc823c2389f9cd06955d/docs/GENERAL-PLAN.md#critical-review-of-the-music-engine). The bibliographic data (authors, year, journal and DOI) were checked with searches. The content is summarized from abstracts and records, not from the full text. It is advisable to read the whole article before basing a design decision on it.
 
 | Source | How it is used in ChordSlots |
 |---|---|

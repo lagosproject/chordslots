@@ -1,6 +1,6 @@
 # Task 5: Brightness listening pairs
 
-Material for task 5 in `docs/GENERAL-PLAN.md` (carry out the Brightness listening) and the protocol in `docs/CONTINUITY-PLAN.md` ("Listening protocol with producers"). Twelve pairs of four-chord loops: six in C major and six in A minor. Each pair is two MIDI files. A second, matched set (pairs 13-22, see "Matched set" below) was added so that register and colour effects can be compared at equal size.
+Material for the [Brightness listening study](https://github.com/lagosproject/chordslots/issues/7). Follow the [producer listening protocol](../../../docs/BRIGHTNESS-LISTENING.md). Twelve pairs of four-chord loops: six in C major and six in A minor. Each pair is two MIDI files. A second, matched set (pairs 13-22, see "Matched set" below) was added so that register and colour effects can be compared at equal size.
 
 ## Contents
 

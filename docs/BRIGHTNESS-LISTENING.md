@@ -1,6 +1,6 @@
 # Brightness listening protocol
 
-See the [general plan](GENERAL-PLAN.md) for the status and the order of work.
+See the [Brightness listening issue](https://github.com/lagosproject/chordslots/issues/7) for recruitment, status and the control decision.
 
 ## Listening protocol with producers
 

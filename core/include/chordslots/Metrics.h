@@ -226,7 +226,7 @@ struct ChordMetrics
     (low end) and aug, maj7#11 (high end) to exactly 0 or 1 for most roots and
     scales (R4, H3). A value above 0 replaces the clamp by a bounded tanh curve
     with the same ends, so those chords keep a distinct value. About 0.8 is a
-    gentle setting (slope 0.87 at the middle). Off until validated (GENERAL-PLAN, R4). */
+    gentle setting (slope 0.87 at the middle). Off pending listening validation (issue #11). */
 inline constexpr float kBrightnessSoftClip = 0.0f;
 
 inline float softClip01 (float x, float k)
@@ -263,7 +263,7 @@ inline float typeDissonance (int type)
 
 /** Weight of the tritone-resolution term in Tension. Zero keeps the previous
     behaviour. The audits in docs/audits suggest a small positive value, but it
-    stays off until it is validated on data not used to choose it (GENERAL-PLAN, R2). */
+    stays off until it is validated on data not used to choose it (issue #17). */
 inline constexpr float kTritoneWeight = 0.0f;
 
 /** True when the chord's own tones (intervals below one octave, so extensions
@@ -341,7 +341,7 @@ inline float blendContextualTension (float staticTension, float strain, float mo
     behaviour. In a minor key the major V (the harmonic-minor dominant) is part
     of the key's own harmony, not a borrowed bright chord, yet its major third
     makes it read as bright and it loses to the dark targets of minor moods.
-    Off until validated (GENERAL-PLAN, H9 and R11). */
+    Off until validated (issue #18). */
 inline constexpr float kMinorDominantContext = 0.0f;
 
 /** Same idea for the other major chords that are native to a minor key: the
@@ -350,7 +350,7 @@ inline constexpr float kMinorDominantContext = 0.0f;
     `qualityBrightness`, which is context-free, so dark moods never choose them,
     although bVII is the most frequent upper-degree chord of minor-key songs in
     the corpora (13-16 %). 0 keeps the previous behaviour. Off until validated
-    (GENERAL-PLAN, "Mechanism behind the excess of minor v and the shortage of bVII"). */
+    (issue #19). */
 inline constexpr float kMinorDiatonicMajorContext = 0.0f;
 
 /** True for a chord with a major third whose root is bIII, bVI or bVII of the

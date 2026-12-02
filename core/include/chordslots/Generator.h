@@ -333,7 +333,7 @@ struct Mood
 
 /** When true, each mood brings its own strength for the minor-key diatonic
     major-chord Brightness context (Mood::diatonicContext) instead of the global
-    kMinorDiatonicMajorContext. Off until validated by listening (GENERAL-PLAN). */
+    kMinorDiatonicMajorContext. Off pending listening validation (issue #19). */
 inline constexpr bool kMoodDiatonicContext = false;
 
 inline const std::vector<Mood>& moods()

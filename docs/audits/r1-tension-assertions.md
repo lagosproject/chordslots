@@ -1,6 +1,6 @@
 # R1 tension-hierarchy assertions
 
-Assertions added to `testTensionHierarchy()` in `tests/core_tests.cpp` for task R1 of the [general plan](../GENERAL-PLAN.md) (finding H1). They use the static metric `tensionOf` (`kTritoneWeight = 0`), with C major as the key unless stated. Measured on 18 November 2026.
+Assertions added to `testTensionHierarchy()` in `tests/core_tests.cpp` for the [music-theory conformance review](https://github.com/lagosproject/chordslots/issues/8) (finding H1). They use the static metric `tensionOf` (`kTritoneWeight = 0`), with C major as the key unless stated. Measured on 18 November 2026.
 
 Textbook assertions that fail today are listed as **known failing**. They are printed and do not fail the build. A known-failing assertion that starts to pass is also printed, so the list can be trimmed. Debatable assertions are printed with their values and never fail.
 
@@ -32,5 +32,5 @@ DB1 is the dim-versus-m7b5 pair that the task named. Whether a diminished triad 
 
 ## Not done
 
-- **Moving "vi as tonic" and "vii° as dominant" to debatable.** These assertions are not in the repository. The R1 list (44 assertions plus 3 debatable) and the R1b list (19 assertions) are only described in `GENERAL-PLAN.md`. Neither `tests/`, `docs/audits/` nor the CMake files contain them, and a search for `Gmaj7`, `Cdim` and `Caug` finds only the plan. Their source must be located before they can be moved.
+- **Moving "vi as tonic" and "vii° as dominant" to debatable.** These assertions are not in the repository. The R1 list (44 assertions plus 3 debatable) and the R1b list (19 assertions) are only described in the [November 2026 engine review](https://github.com/lagosproject/chordslots/blob/d246643b21a73369d1d0fc823c2389f9cd06955d/docs/GENERAL-PLAN.md#preliminary-results-of-r1-r3-r4-and-r5). Neither `tests/`, `docs/audits/` nor the CMake files contain them, and a search for `Gmaj7`, `Cdim` and `Caug` finds only the plan. Their source must be located before they can be moved.
 - The existing check that G (V triad) is less tense than G7 is already in `testMetricOrdering` and is not duplicated here, although TH2 covers the same pair.

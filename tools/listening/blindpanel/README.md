@@ -1,6 +1,6 @@
 # R7: blind panel of judges
 
-Material for R7 in `docs/GENERAL-PLAN.md`: several people, including at least one with music-theory training, rate ChordSlots progressions, random progressions and corpus progressions blind. The table of inter-judge agreement and the condition comparison come from `analyse_panel.py`.
+Material for the [blind panel on progression quality](https://github.com/lagosproject/chordslots/issues/14): several people, including at least one with music-theory training, rate ChordSlots progressions, random progressions and corpus progressions blind. The table of inter-judge agreement and the condition comparison come from `analyse_panel.py`.
 
 ## Contents
 
